@@ -1,0 +1,30 @@
+TODO - just some scattered notes for now. gotta clean up.
+
+### Low Hanging Fruit
+
+* Port to Go for performance, memory, package size, threading will be useful too.
+
+* Space efficiency
+	* sqlite3 vacuum
+	* don't copy the osmnames database in every grain?
+* UX / Leaflet
+	* Upgrade to the GL one? Looks much nicer.
+* Protomaps and all of that - I don't understand everything, I just use the simplest version! Maybe we can do a lot more.
+* Basic improvements to search
+* Gnome Maps integration (Nextcloud API right?)
+* JS -> Typescrypt
+* Help me extract all regions (assuming I only start with major metros or something)? I can do the converting. I just need the regions, which are not mere squares. And I want to make sure I don't miss anything on the borders, across the borders, etc. Neither search index nor display.
+
+* Generating tiles:
+	* Figure out what else i might need to consider and leave that as a TODO here.
+		* (earth, ferry, water names (without the extra lakes everywhere!), etc. Compare with openmaptiles file)
+		* housenumbers - except protomaps doesn’t even do this normally. - Contribute to Protomaps?
+
+* Anyone who's good at OSM, any way I'm doing something stupid
+
+### Some less easy stuff:
+
+* Searching addresses (link to github)
+* Routing? Low priority. Export to Organic Maps for that.
+* Parallelize the build process by region
+* Sync with Gnome maps? Using Nextcloud Maps' thing.
