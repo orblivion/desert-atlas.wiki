@@ -1,5 +1,7 @@
 TODO - just some scattered notes for now. gotta clean up.
 
+If you have an idea of where you'd like to to help out, it would probably be best to reach out first to make sure we're on the same page before diving in with a lot of work that might not work out.
+
 ### Low Hanging Fruit
 
 * Port to Go for performance, memory, package size, threading will be useful too.
