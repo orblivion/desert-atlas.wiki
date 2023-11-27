@@ -16,6 +16,7 @@ If you have an idea of where you'd like to to help out, it would probably be bes
 * Gnome Maps integration (Nextcloud API right?)
 * JS -> Typescrypt
 * Help me extract all regions (assuming I only start with major metros or something)? I can do the converting. I just need the regions, which are not mere squares. And I want to make sure I don't miss anything on the borders, across the borders, etc. Neither search index nor display.
+* Import kml from Organic Maps to Desert Atlas
 
 * Generating tiles:
 	* Figure out what else i might need to consider and leave that as a TODO here.
