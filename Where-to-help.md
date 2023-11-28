@@ -17,7 +17,7 @@ I would just ask that you reach out before committing a lot of time, just to mak
             * Instead, have the osmnames database file be part of the app. Each search request would then query the osmnames database database and the (single) database containing the data from the imported downloaded regions CSVs. Or, maybe query one or the other depending on zoom level, etc?
 * UX / Leaflet
 * Rendering
-	* Switch to [MapLibre GL](https://docs.protomaps.com/pmtiles/maplibre) (which I think looks nicer) or [OpenLayers](https://docs.protomaps.com/pmtiles/openlayers) (haven't checked out)?
+	* Switch to [MapLibre GL](https://docs.protomaps.com/pmtiles/maplibre) (which iirc looks nicer) or [OpenLayers](https://docs.protomaps.com/pmtiles/openlayers) (haven't checked out)?
         * Improve the data contained in the pmtiles files, and how it's displayed (keeping in mind that changing to MapLibreGL or OpenLayers might affect the latter)
 * Protomaps and all of that - I don't understand everything, I just use the simplest version! Maybe we can do a lot more.
 * Basic improvements to search
