@@ -11,6 +11,7 @@ I would just ask that you reach out (creating a new issue or commenting on an ex
 
 * Space efficiency
 	* sqlite3 [vacuum](https://sqlite.org/lang_vacuum.html). Run this after every import or delete?
+
         * sqlite3 - anything that could shrink the database?
             * It's mostly text. The csv files I import compress so well. I would even be open to having the db compressed on disk but decompressed into /tmp just to run.
 	* Don't copy the osmnames database in every grain? It takes up a lot of space for an empty map.
