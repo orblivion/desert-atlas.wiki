@@ -10,8 +10,11 @@ I would just ask that you reach out before committing a lot of time, just to mak
     * This is something I have familiarity with, but I plan to split it up into parts that I could delegate.
 
 * Space efficiency
-	* sqlite3 vacuum
-	* don't copy the osmnames database in every grain?
+	* sqlite3 [vacuum](https://sqlite.org/lang_vacuum.html). Run this after every import or delete?
+        * sqlite3 - anything that could shrink the database?
+            * It's mostly text. The csv files I import compress so well. I would even be open to having the db compressed on disk but decompressed into /tmp just to run.
+	* Don't copy the osmnames database in every grain? It takes up a lot of space for an empty map.
+            * Instead, have the osmnames database file be part of the app. Each search request would then query the osmnames database database and the (single) database containing the data from the imported downloaded regions CSVs. Or, maybe query one or the other depending on zoom level, etc?
 * UX / Leaflet
 	* Upgrade to the GL one? Looks much nicer.
 * Protomaps and all of that - I don't understand everything, I just use the simplest version! Maybe we can do a lot more.
