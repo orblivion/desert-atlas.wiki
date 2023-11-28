@@ -1,6 +1,8 @@
 TODO - just some scattered notes for now. gotta clean up.
 
-If you have an idea of where you'd like to to help out, it would probably be best to reach out first to make sure we're on the same page before diving in with a lot of work that might not work out.
+If something below sounds like something you can easily help out with, it would be appreciated. The first version of Desert Atlas was created with a surface level understanding of a lot of different things. If you have other ideas, of course I'm all ears as well.
+
+I would just ask that you reach out before committing a lot of time, just to make sure we're on the same page about where to take things. I don't want people to dive in with a lot of work that doesn't end up working out.
 
 ### Low Hanging Fruit
 
