@@ -6,7 +6,7 @@ I would just ask that you reach out before committing a lot of time, just to mak
 
 ### Low Hanging Fruit
 
-* Port to Go for performance, memory, package size, and threading (concurrent downloads, probably other things)
+* Port backend to Go for performance (start-up time in particular), memory, package size, and threading (concurrent downloads, probably other things)
     * This is something I have familiarity with, but I plan to split it up into parts that I could delegate.
 
 * Space efficiency
@@ -34,3 +34,4 @@ I would just ask that you reach out before committing a lot of time, just to mak
 * Routing? Low priority. Export to Organic Maps for that.
 * Parallelize the build process by region
 * Copy the [NextCloud API](https://github.com/orgs/organicmaps/discussions/776) as a more convenient option than importing/exporting KML files. Hopefully get support for a few clients like Organic Maps and Gnome Maps.
+* Port front end to Go/WASM. Sounded like an interesting way to avoid the javascript ecosystem.
