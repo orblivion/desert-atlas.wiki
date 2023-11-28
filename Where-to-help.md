@@ -6,7 +6,8 @@ I would just ask that you reach out before committing a lot of time, just to mak
 
 ### Low Hanging Fruit
 
-* Port to Go for performance, memory, package size, threading will be useful too.
+* Port to Go for performance, memory, package size, and threading (concurrent downloads, probably other things)
+    * This is something I have familiarity with, but I plan to split it up into parts that I could delegate.
 
 * Space efficiency
 	* sqlite3 vacuum
