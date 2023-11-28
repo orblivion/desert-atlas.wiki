@@ -13,7 +13,6 @@ If you have an idea of where you'd like to to help out, it would probably be bes
 	* Upgrade to the GL one? Looks much nicer.
 * Protomaps and all of that - I don't understand everything, I just use the simplest version! Maybe we can do a lot more.
 * Basic improvements to search
-* Copy the [NextCloud API](https://github.com/orgs/organicmaps/discussions/776) as a more convenient option than importing/exporting KML files. Hopefully get support for a few clients like Organic Maps and Gnome Maps.
 * JS -> Typescrypt
 * Help me extract all regions (assuming I only start with major metros or something)? I can do the converting. I just need the regions, which are not mere squares. And I want to make sure I don't miss anything on the borders, across the borders, etc. Neither search index nor display.
 * Import kml from Organic Maps to Desert Atlas
@@ -31,4 +30,4 @@ If you have an idea of where you'd like to to help out, it would probably be bes
 * Searching addresses (link to github)
 * Routing? Low priority. Export to Organic Maps for that.
 * Parallelize the build process by region
-* Sync with Gnome maps? Using Nextcloud Maps' thing.
+* Copy the [NextCloud API](https://github.com/orgs/organicmaps/discussions/776) as a more convenient option than importing/exporting KML files. Hopefully get support for a few clients like Organic Maps and Gnome Maps.
