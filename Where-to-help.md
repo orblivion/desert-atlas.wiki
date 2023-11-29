@@ -71,7 +71,7 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
     * I've also heard of use of [BBBike](https://extract.bbbike.org/)'s extracts. I don't know what all they could offer.
 
 * Searching addresses
-    * Related to [this one](https://github.com/orblivion/desert-atlas/issues/24) but I assume there's a lot more to address than simply matching street name and number in a fuzzy search. That said if we can get 80% of the way there with that I'm for it.
+    * Related to [this one](https://github.com/orblivion/desert-atlas/issues/24) but I assume there's a lot more to address search than simply matching street name and number in a fuzzy search. That said if we can get 80% of the way there with that I'm for it.
 * Navigation? Very low priority. You can export to Organic Maps for that.
 * Parallelize the build process by region
 * Copy the [NextCloud API](https://github.com/orgs/organicmaps/discussions/776) as a more convenient option than importing/exporting KML files. Hopefully get support for a few clients like Organic Maps and Gnome Maps.
