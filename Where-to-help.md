@@ -52,10 +52,6 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
     * TypeScript - I may want to try Go/WASM, but in the short run Typscript is probably a good idea *if it's quick*.
     * Do everything using Debian packages? I'd like to continue to avoid npm if at all possible.
 
-* Import kml from Organic Maps -> Desert Atlas (We only have the other way around)
-    * UI-wise on Android at least, I wonder if we can avoid having to mess with the file manager, but I doubt it
-    * If we endeavor to do a sync API (see below) this may be obviated, but that's long term
-
 * Anyone who's generally familiar with OSM, Protomaps, etc etc.
     * let me know any way I'm doing something stupid, inefficient, etc.
     * let me know if there's a cool feature or enhancement that I'm not using!
@@ -63,6 +59,9 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 * Browser/App integration
     * Detecting support for [map://](https://github.com/orblivion/desert-atlas/issues/15) and [geo://](https://github.com/orblivion/desert-atlas/issues/14) links so users know before they try.
     * ["Open in external app" failed in Fennec browser](https://github.com/orblivion/desert-atlas/issues/48) (if it fails here it might fail in Firefox overall)
+    * Import kml from Organic Maps -> Desert Atlas (We only have the other way around)
+        * UI-wise on Android at least, I wonder if we can avoid having to mess with the file manager, but I doubt it
+        * If we endeavor to do a sync API (see below) this may be obviated, but that's long term
 
 ### Some less easy stuff:
 
