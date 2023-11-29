@@ -67,7 +67,7 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 
 * Split `planet.osm.pbf` into "administrative regions" (countries, states, parts thereof for big ones, etc, like Organic Maps does) instead of rectangles. See the [post-launch](https://github.com/orblivion/desert-atlas/issues/4) section here.
     * [Geofabrik's extract process](https://download.geofabrik.de/technical.html). They don't publicize their actual scripts.
-        * Their download policy is per-file, which wouldn't allow me to just download all of the regions already split. That said, it does allow for downloading each continent, in case that helps somehow.
+        * The limiting factor of their download policy is per-_file_, which prohibits simply downloading (for instance) every country individually in one day. That said, it does allow for downloading every _continent_, in case that helps somehow.
     * I've also heard of use of [BBBike](https://extract.bbbike.org/)'s extracts. I don't know what all they could offer.
 
 * Searching addresses
