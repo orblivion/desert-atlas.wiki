@@ -21,21 +21,22 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 * UI/UX, Design, Leaflet (see [existing issues](https://github.com/orblivion/desert-atlas/issues?q=is%3Aissue+is%3Aopen+label%3Aux))
     * Assuming we keep leaflet (see below regarding MapLibre GL and OpenLayer), anybody generally good with UI/UX or even copywriting could probably clean things up. 
 
-* Rendering
+* Rendering (OSM familiarity)
     * Switch to [MapLibre GL](https://docs.protomaps.com/pmtiles/maplibre) (which iirc looks nicer) or [OpenLayers](https://docs.protomaps.com/pmtiles/openlayers) (haven't checked out)?
 
-* Data in tiles:
+* Data in tiles (OSM familiarity):
     * Improve the data contained in the pmtiles files, and how it's displayed (keeping in mind that changing to MapLibre GL or OpenLayers might affect the latter)
     * Fix up land area types and water (earth, ferry, water names (without the extra lakes everywhere!), etc. Compare with [openmaptiles-based lua script](https://github.com/systemed/tilemaker/blob/master/resources/process-openmaptiles.lua).
         * In particular, water is kind of messed up right now. See the area around the statue of liberty.
     * Show housenumbers, though I think Protomaps on Leaflet doesn't do this normally. Would need to edit protomaps.js (or the equivalent for MapLibre GL or OpenLayers).
     * [Less car-centric items on the map](https://github.com/orblivion/desert-atlas/issues/56)
 
-* Data in search index
+* Data in search index (OSM familiarity)
     * I want to start adding more OSM metadata to the search index, which would give the user options and maybe can be used in plain search otherwise. I describe it in [this issue](https://github.com/orblivion/desert-atlas/issues/24) for the sake of displaying to the user but it would also make it available for search.
     * [Less car-centric items to show up in search](https://github.com/orblivion/desert-atlas/issues/56)
+    * [Look at relations when extracting serach data](https://github.com/orblivion/desert-atlas/issues/43)
 
-* Basic improvements to search (sqlite+fts5)
+* Basic improvements to search (sqlite+fts5 familiarity)
     * [Search non-latin characters](https://github.com/orblivion/desert-atlas/issues/39)
     * [Short queries](https://github.com/orblivion/desert-atlas/issues/10)
     * [Make "&" equivalent to "and"](https://github.com/orblivion/desert-atlas/issues/6)
