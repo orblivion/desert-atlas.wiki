@@ -6,9 +6,6 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 
 ### Low Hanging Fruit
 
-* Rewrite backend from Python to Go for performance (start-up time in particular), memory, package size, and threading (concurrent downloads, probably other things)
-    * This is something I have familiarity with, but I plan to split it up into parts that I could delegate.
-
 * [Space efficiency](https://github.com/orblivion/desert-atlas/issues/58) (sqlite3 familiarity)
     * sqlite3 [vacuum](https://sqlite.org/lang_vacuum.html). Run this after every import or delete?
     * sqlite3 - anything that could shrink the database?
@@ -45,17 +42,21 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
     * [Make "&" equivalent to "and"](https://github.com/orblivion/desert-atlas/issues/6)
     * [Searching for nearby items across the 180/-180 longitude line](https://github.com/orblivion/desert-atlas/issues/32)
 
-* Basic frontend code cleanup (JS/Typescript familiarity)
-    * Clean up the code, maybe multiple files, etc
-    * TypeScript - I may want to try Go/WASM, but in the short run Typscript is probably a good idea *if it's quick*.
-    * Do everything using Debian packages? I'd like to continue to avoid npm if at all possible.
-
 * Browser/App integration
     * Detecting support for [map://](https://github.com/orblivion/desert-atlas/issues/15) and [geo://](https://github.com/orblivion/desert-atlas/issues/14) links so users know before they try.
     * ["Open in external app" failed in Fennec browser](https://github.com/orblivion/desert-atlas/issues/48) (if it fails here it might fail in Firefox overall)
     * Import kml from Organic Maps -> Desert Atlas (We only have the other way around)
         * UI-wise on Android at least, I wonder if we can avoid having to mess with the file manager, but I doubt it
         * If we endeavor to do a sync API (see below) this may be obviated, but that's long term
+
+* Backend rewrite from Python to Go
+    * For performance (start-up time in particular), memory, package size, and threading (concurrent downloads, probably other things)
+    * This is something I have familiarity with, but I plan to split it up into parts that I could delegate.
+
+* Basic frontend code cleanup (JS/Typescript familiarity)
+    * Clean up the code, maybe multiple files, etc
+    * TypeScript - I may want to try Go/WASM, but in the short run Typscript is probably a good idea *if it's quick*.
+    * Do everything using Debian packages? I'd like to continue to avoid npm if at all possible.
 
 * Anyone who's generally familiar with OSM, Protomaps, etc etc.
     * let me know any way I'm doing something stupid, inefficient, etc.
