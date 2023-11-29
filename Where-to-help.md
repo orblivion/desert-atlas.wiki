@@ -27,10 +27,11 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
     * Switch to [MapLibre GL](https://docs.protomaps.com/pmtiles/maplibre) (which iirc looks nicer) or [OpenLayers](https://docs.protomaps.com/pmtiles/openlayers) (haven't checked out)?
 * Data in tiles:
     * Improve the data contained in the pmtiles files, and how it's displayed (keeping in mind that changing to MapLibre GL or OpenLayers might affect the latter)
-    * Fix up land area types and water (earth, ferry, water names (without the extra lakes everywhere!), etc. Compare with [openmaptiles file](https://github.com/systemed/tilemaker/blob/master/resources/process-openmaptiles.lua).
+    * Fix up land area types and water (earth, ferry, water names (without the extra lakes everywhere!), etc. Compare with [openmaptiles-based lua script](https://github.com/systemed/tilemaker/blob/master/resources/process-openmaptiles.lua).
         * In particular, water is kind of messed up right now. See the area around the statue of liberty.
     * Show housenumbers, though I think Protomaps on Leaflet doesn't do this normally. Would need to edit protomaps.js (or the equivalent for MapLibre GL or OpenLayers).
 * Basic improvements to search
+    * I want to start adding more OSM metadata to the search index which would give the user options and maybe can be used in plain search otherwise.
 * Basic frontend cleanup
     * Clean up the code, maybe multiple files, etc
     * TypeScript - I may want to try Go/WASM, but in the short run Typscript is probably a good idea *if it's quick*.
