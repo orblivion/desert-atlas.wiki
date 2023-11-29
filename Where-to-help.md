@@ -75,5 +75,5 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 * Navigation? Very low priority. You can export to Organic Maps for that.
 * Parallelize the build process by region.
     * Right now it takes ~2.5 days to build the planet. Splitting the world into rectangles is maybe 10% of this time. Each rectangle could be independently prepared in different Nanodes, Lambdas, Kuberneteses or whatever.
-* Copy the [NextCloud API](https://github.com/orgs/organicmaps/discussions/776) as a more convenient option than importing/exporting KML files. Hopefully get support for a few clients like Organic Maps and Gnome Maps.
+* Copy the [NextCloud API](https://github.com/orgs/organicmaps/discussions/776) as a more convenient option than importing/exporting KML files. Get support for a few clients like (iirc) Organic Maps and Gnome Maps this way.
 * Port front end to Go/WASM. Sounded like an interesting way to avoid the javascript ecosystem.
