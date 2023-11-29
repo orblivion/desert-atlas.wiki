@@ -8,7 +8,7 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 
 ### Low Hanging Fruit
 
-* Port backend from Python to Go for performance (start-up time in particular), memory, package size, and threading (concurrent downloads, probably other things)
+* Rewrite backend from Python to Go for performance (start-up time in particular), memory, package size, and threading (concurrent downloads, probably other things)
     * This is something I have familiarity with, but I plan to split it up into parts that I could delegate.
 
 * Space efficiency
