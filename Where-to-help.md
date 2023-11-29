@@ -70,8 +70,9 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
         * Their download policy is per-file, which wouldn't allow me to just download all of the regions already split. That said, it does allow for downloading each continent, in case that helps somehow.
     * I've also heard of use of [BBBike](https://extract.bbbike.org/)'s extracts. I don't know what all they could offer.
 
-* Searching addresses (link to github)
-* Routing? Low priority. Export to Organic Maps for that.
+* Searching addresses
+    * Related to (https://github.com/orblivion/desert-atlas/issues/24)[this one] but address search is probably not simply matching street name and number in a fuzzy search.
+* Navigation? Very low priority. You can export to Organic Maps for that.
 * Parallelize the build process by region
 * Copy the [NextCloud API](https://github.com/orgs/organicmaps/discussions/776) as a more convenient option than importing/exporting KML files. Hopefully get support for a few clients like Organic Maps and Gnome Maps.
 * Port front end to Go/WASM. Sounded like an interesting way to avoid the javascript ecosystem.
