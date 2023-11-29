@@ -17,10 +17,11 @@ I would just ask that you reach out (creating a new issue or commenting on an ex
     * Don't copy the osmnames database in every grain? It takes up a lot of space for an empty map.
         * Instead, have the osmnames database file be part of the app. Each search request would then query the osmnames database database and the (single) database containing the data from the imported downloaded regions CSVs. Or, maybe query one or the other depending on zoom level, etc?
 
-* UX / Leaflet
+* UI/UX, Leaflet
+    * Assuming we keep leaflet (see below regarding MapLibre GL and OpenLayer), anybody generally good with UI/UX or even copywriting could probably clean things up. 
 * Rendering
-	* Switch to [MapLibre GL](https://docs.protomaps.com/pmtiles/maplibre) (which iirc looks nicer) or [OpenLayers](https://docs.protomaps.com/pmtiles/openlayers) (haven't checked out)?
-        * Improve the data contained in the pmtiles files, and how it's displayed (keeping in mind that changing to MapLibreGL or OpenLayers might affect the latter)
+    * Switch to [MapLibre GL](https://docs.protomaps.com/pmtiles/maplibre) (which iirc looks nicer) or [OpenLayers](https://docs.protomaps.com/pmtiles/openlayers) (haven't checked out)?
+    * Improve the data contained in the pmtiles files, and how it's displayed (keeping in mind that changing to MapLibreGL or OpenLayers might affect the latter)
 * Protomaps and all of that - I don't understand everything, I just use the simplest version! Maybe we can do a lot more.
 * Basic improvements to search
 * JS -> Typescrypt
@@ -29,9 +30,9 @@ I would just ask that you reach out (creating a new issue or commenting on an ex
 * Use the same sync protocol that Gnome Maps <-> NextCloud Maps uses
 
 * Generating tiles:
-	* Figure out what else i might need to consider and leave that as a TODO here.
-		* (earth, ferry, water names (without the extra lakes everywhere!), etc. Compare with openmaptiles file)
-		* housenumbers - except protomaps doesn’t even do this normally. - Contribute to Protomaps?
+    * Figure out what else i might need to consider and leave that as a TODO here.
+        * (earth, ferry, water names (without the extra lakes everywhere!), etc. Compare with openmaptiles file)
+        * housenumbers - except protomaps doesn’t even do this normally. - Contribute to Protomaps?
 
 * Anyone who's good at OSM, any way I'm doing something stupid
 
