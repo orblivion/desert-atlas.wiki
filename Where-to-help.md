@@ -29,7 +29,7 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
     * Improve the data contained in the pmtiles files, and how it's displayed (keeping in mind that changing to MapLibre GL or OpenLayers might affect the latter)
     * Fix up land area types and water (earth, ferry, water names (without the extra lakes everywhere!), etc. Compare with [openmaptiles file](https://github.com/systemed/tilemaker/blob/master/resources/process-openmaptiles.lua).
         * In particular, water is kind of messed up right now. See the area around the statue of liberty.
-    * housenumbers, though protomaps on Leaflet doesn’t even do this normally. Would need to edit protomap.js (or the equivalent for MapLibre GL or OpenLayers).
+    * Show housenumbers, though I think Protomaps on Leaflet doesn't do this normally. Would need to edit protomaps.js (or the equivalent for MapLibre GL or OpenLayers).
 * Basic improvements to search
 * Basic frontend cleanup
     * Clean up the code, maybe multiple files, etc
