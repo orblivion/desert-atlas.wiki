@@ -20,6 +20,7 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 
 * UI/UX, Design, Leaflet (see [existing issues](https://github.com/orblivion/desert-atlas/issues?q=is%3Aissue+is%3Aopen+label%3Aux))
     * Assuming we keep leaflet (see below regarding MapLibre GL and OpenLayer), anybody generally good with UI/UX or even copywriting could probably clean things up. 
+
 * Rendering
     * Switch to [MapLibre GL](https://docs.protomaps.com/pmtiles/maplibre) (which iirc looks nicer) or [OpenLayers](https://docs.protomaps.com/pmtiles/openlayers) (haven't checked out)?
 * Data in tiles:
@@ -27,24 +28,30 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
     * Fix up land area types and water (earth, ferry, water names (without the extra lakes everywhere!), etc. Compare with [openmaptiles-based lua script](https://github.com/systemed/tilemaker/blob/master/resources/process-openmaptiles.lua).
         * In particular, water is kind of messed up right now. See the area around the statue of liberty.
     * Show housenumbers, though I think Protomaps on Leaflet doesn't do this normally. Would need to edit protomaps.js (or the equivalent for MapLibre GL or OpenLayers).
+
 * Basic improvements to search
-    * I want to start adding more OSM metadata to the search index which would give the user options and maybe can be used in plain search otherwise.
+    * I want to [start adding more OSM metadata](https://github.com/orblivion/desert-atlas/issues/24) to the search index which would give the user options and maybe can be used in plain search otherwise.
+    * [Search non-latin characters](https://github.com/orblivion/desert-atlas/issues/39)
+
 * Basic frontend code cleanup
     * Clean up the code, maybe multiple files, etc
     * TypeScript - I may want to try Go/WASM, but in the short run Typscript is probably a good idea *if it's quick*.
     * Do everything using Debian packages? I'd like to continue to avoid npm if at all possible.
-* Split `planet.osm.pbf` into "administrative regions" (countries, states, parts thereof for big ones, etc, like Organic Maps does) instead of rectangles.
-    * [Geofabrik's extract process](https://download.geofabrik.de/technical.html). They don't publicize their actual scripts.
-        * Their download policy is per-file, which wouldn't allow me to just download all of the regions already split. That said, it does allow for downloading each continent, in case that helps somehow.
-    * I've also heard of use of [BBBike](https://extract.bbbike.org/)'s extracts. I don't know what all they could offer.
+
 * Import kml from Organic Maps -> Desert Atlas (We only have the other way around)
     * UI-wise on Android at least, I wonder if we can avoid having to mess with the file manager, but I doubt it
     * If we endeavor to do a sync API (see below) this may be obviated, but that's long term
+
 * Anyone who's generally familiar with OSM, Protomaps, etc etc.
     * let me know any way I'm doing something stupid, inefficient, etc.
     * let me know if there's a cool feature or enhancement that I'm not using!
 
 ### Some less easy stuff:
+
+* Split `planet.osm.pbf` into "administrative regions" (countries, states, parts thereof for big ones, etc, like Organic Maps does) instead of rectangles.
+    * [Geofabrik's extract process](https://download.geofabrik.de/technical.html). They don't publicize their actual scripts.
+        * Their download policy is per-file, which wouldn't allow me to just download all of the regions already split. That said, it does allow for downloading each continent, in case that helps somehow.
+    * I've also heard of use of [BBBike](https://extract.bbbike.org/)'s extracts. I don't know what all they could offer.
 
 * Searching addresses (link to github)
 * Routing? Low priority. Export to Organic Maps for that.
