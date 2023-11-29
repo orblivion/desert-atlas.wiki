@@ -11,12 +11,12 @@ I would just ask that you reach out (creating a new issue or commenting on an ex
 
 * Space efficiency
 
-	* sqlite3 [vacuum](https://sqlite.org/lang_vacuum.html). Run this after every import or delete?
+    * sqlite3 [vacuum](https://sqlite.org/lang_vacuum.html). Run this after every import or delete?
+    * sqlite3 - anything that could shrink the database?
+        * It's mostly text. The csv files I import compress so well. I would even be open to having the db compressed on disk but decompressed into /tmp just to run.
+    * Don't copy the osmnames database in every grain? It takes up a lot of space for an empty map.
+        * Instead, have the osmnames database file be part of the app. Each search request would then query the osmnames database database and the (single) database containing the data from the imported downloaded regions CSVs. Or, maybe query one or the other depending on zoom level, etc?
 
-        * sqlite3 - anything that could shrink the database?
-            * It's mostly text. The csv files I import compress so well. I would even be open to having the db compressed on disk but decompressed into /tmp just to run.
-	* Don't copy the osmnames database in every grain? It takes up a lot of space for an empty map.
-            * Instead, have the osmnames database file be part of the app. Each search request would then query the osmnames database database and the (single) database containing the data from the imported downloaded regions CSVs. Or, maybe query one or the other depending on zoom level, etc?
 * UX / Leaflet
 * Rendering
 	* Switch to [MapLibre GL](https://docs.protomaps.com/pmtiles/maplibre) (which iirc looks nicer) or [OpenLayers](https://docs.protomaps.com/pmtiles/openlayers) (haven't checked out)?
