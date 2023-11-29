@@ -25,7 +25,11 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
     * Assuming we keep leaflet (see below regarding MapLibre GL and OpenLayer), anybody generally good with UI/UX or even copywriting could probably clean things up. 
 * Rendering
     * Switch to [MapLibre GL](https://docs.protomaps.com/pmtiles/maplibre) (which iirc looks nicer) or [OpenLayers](https://docs.protomaps.com/pmtiles/openlayers) (haven't checked out)?
-    * Improve the data contained in the pmtiles files, and how it's displayed (keeping in mind that changing to MapLibreGL or OpenLayers might affect the latter)
+* Data in tiles:
+    * Improve the data contained in the pmtiles files, and how it's displayed (keeping in mind that changing to MapLibre GL or OpenLayers might affect the latter)
+    * Fix up land area types and water (earth, ferry, water names (without the extra lakes everywhere!), etc. Compare with [openmaptiles file](https://github.com/systemed/tilemaker/blob/master/resources/process-openmaptiles.lua).
+        * In particular, water is kind of messed up right now. See the area around the statue of liberty.
+    * housenumbers, though protomaps on Leaflet doesn’t even do this normally. Would need to edit protomap.js (or the equivalent for MapLibre GL or OpenLayers).
 * Basic improvements to search
 * Basic frontend cleanup
     * Clean up the code, maybe multiple files, etc
@@ -38,12 +42,6 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 * Import kml from Organic Maps -> Desert Atlas (We only have the other way around)
     * UI-wise on Android at least, I wonder if we can avoid having to mess with the file manager, but I doubt it
     * If we endeavor to do a sync API (see below) this may be obviated, but that's long term
-
-* Generating tiles:
-    * Figure out what else i might need to consider and leave that as a TODO here.
-        * (earth, ferry, water names (without the extra lakes everywhere!), etc. Compare with openmaptiles file)
-        * housenumbers - except protomaps doesn’t even do this normally. - Contribute to Protomaps?
-
 * Anyone who's generally familiar with OSM, Protomaps, etc etc.
     * let me know any way I'm doing something stupid, inefficient, etc.
     * let me know if there's a cool feature or enhancement that I'm not using!
