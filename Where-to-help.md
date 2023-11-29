@@ -24,7 +24,6 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 * Rendering
     * Switch to [MapLibre GL](https://docs.protomaps.com/pmtiles/maplibre) (which iirc looks nicer) or [OpenLayers](https://docs.protomaps.com/pmtiles/openlayers) (haven't checked out)?
     * Improve the data contained in the pmtiles files, and how it's displayed (keeping in mind that changing to MapLibreGL or OpenLayers might affect the latter)
-* Protomaps and all of that - I don't understand everything, I just use the simplest version! Maybe we can do a lot more.
 * Basic improvements to search
 * Basic frontend cleanup
     * Clean up the code, maybe multiple files, etc
@@ -42,7 +41,9 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
         * (earth, ferry, water names (without the extra lakes everywhere!), etc. Compare with openmaptiles file)
         * housenumbers - except protomaps doesn’t even do this normally. - Contribute to Protomaps?
 
-* Anyone who's good at OSM, any way I'm doing something stupid
+* Anyone who's generally familiar with OSM, Protomaps, etc etc.
+    * let me know any way I'm doing something stupid, inefficient, etc.
+    * let me know if there's a cool feature or enhancement that I'm not using!
 
 ### Some less easy stuff:
 
