@@ -20,6 +20,7 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 
 * UI/UX, Design, Leaflet (see [existing issues](https://github.com/orblivion/desert-atlas/issues?q=is%3Aissue+is%3Aopen+label%3Aux))
     * Assuming we keep leaflet (see below regarding MapLibre GL and OpenLayer), anybody generally good with UI/UX or even copywriting could probably clean things up. 
+    * Anybody with design sensibility can see I need help!
 
 * Rendering (OSM familiarity)
     * Switch to [MapLibre GL](https://docs.protomaps.com/pmtiles/maplibre) (which iirc looks nicer) or [OpenLayers](https://docs.protomaps.com/pmtiles/openlayers) (haven't checked out)?
