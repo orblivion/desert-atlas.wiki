@@ -2,7 +2,7 @@ TODO - just some scattered notes for now. gotta clean up.
 
 Check out the [announcement blog post](https://sandstorm.org/news/2023-11-14-osm-on-sandstorm) for a quick overview of how I put together the first version of Desert Atlas.
 
-If something below sounds like something you can easily help out with, or even offer a bit of advice on, it would be appreciated. The first version of Desert Atlas was created with a surface level understanding of a lot of different things. If you have ideas not listed here, of course I'm all ears as well.
+If something below sounds like something you can easily help out with, or even offer a bit of advice on, it would be appreciated. The first version of Desert Atlas was created with a surface level understanding of a lot of different things. If you have ideas not listed here, of course I'm all ears.
 
 I would just ask that you reach out (creating a [new issue](https://github.com/orblivion/desert-atlas/issues), commenting on an existing issue, or [starting a discussion](https://github.com/orblivion/desert-atlas/discussions)) before committing a lot of time, just to make sure we're on the same page about where to take things. I don't want people to dive in with a lot of work that doesn't end up working out.
 
