@@ -33,8 +33,9 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
     * [Geofabrik's extract process](https://download.geofabrik.de/technical.html). They don't publicize their actual scripts.
         * Their download policy is per-file, which wouldn't allow me to just download all of the regions already split. That said, it does allow for downloading each continent, in case that helps somehow.
     * I've also heard of use of [BBBike](https://extract.bbbike.org/)'s extracts. I don't know what all they could offer.
-* Import kml from Organic Maps to Desert Atlas
-* Use the same sync protocol that Gnome Maps <-> NextCloud Maps uses
+* Import kml from Organic Maps -> Desert Atlas (We only have the other way around)
+    * UI-wise on Android at least, I wonder if we can avoid having to mess with the file manager, but I doubt it
+    * If we endeavor to do a sync API (see below) this may be obviated, but that's long term
 
 * Generating tiles:
     * Figure out what else i might need to consider and leave that as a TODO here.
