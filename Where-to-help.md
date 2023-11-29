@@ -28,7 +28,7 @@ I would just ask that you reach out (creating a new issue or commenting on an ex
 * Basic improvements to search
 * Basic frontend cleanup
     * Clean up the code, maybe multiple files, etc
-    * Typescrypt - I may want to try Go/WASM, but in the short run Typscript is probably a good idea *if it's quick*.
+    * TypeScript - I may want to try Go/WASM, but in the short run Typscript is probably a good idea *if it's quick*.
     * Do everything using Debian packages? I'd like to continue to avoid npm if at all possible.
 * Help me extract all regions (assuming I only start with major metros or something)? I can do the converting. I just need the regions, which are not mere squares. And I want to make sure I don't miss anything on the borders, across the borders, etc. Neither search index nor display.
 * Import kml from Organic Maps to Desert Atlas
