@@ -19,7 +19,7 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
     * sqlite3 - anything that could shrink the database?
         * It's mostly text. The csv files I import compress so well and expand into a comparatively huge database file. I would even be open to having the db compressed on disk but decompressed into /tmp just to run, though that runs the risk of being slow to start.
     * Don't copy the osmnames database (cities and large towns that are searchable before downloading regions) in every grain? It takes up a lot of space for an empty map.
-        * Instead, have the osmnames database file be part of the app. Each search request would then query the osmnames database database and the (single) database containing the data from the imported downloaded regions CSVs. (maybe using [this feature](https://simonwillison.net/2021/Feb/21/cross-database-queries/)?) Or, maybe query one or the other depending on zoom level, etc?
+        * Instead, have the osmnames database file be part of the app (won't take up more space for each new grain). Each search request would then query the osmnames database database and the (single) database containing the data from the imported downloaded regions CSVs. (maybe using [this feature](https://simonwillison.net/2021/Feb/21/cross-database-queries/)?) Or, maybe query one or the other depending on zoom level, etc?
 
 * UI/UX, Leaflet
     * Assuming we keep leaflet (see below regarding MapLibre GL and OpenLayer), anybody generally good with UI/UX or even copywriting could probably clean things up. 
