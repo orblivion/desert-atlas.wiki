@@ -26,7 +26,10 @@ I would just ask that you reach out (creating a new issue or commenting on an ex
     * Improve the data contained in the pmtiles files, and how it's displayed (keeping in mind that changing to MapLibreGL or OpenLayers might affect the latter)
 * Protomaps and all of that - I don't understand everything, I just use the simplest version! Maybe we can do a lot more.
 * Basic improvements to search
-* JS -> Typescrypt
+* Basic frontend cleanup
+    * Clean up the code, maybe multiple files, etc
+    * Typescrypt - I may want to try Go/WASM, but in the short run Typscript is probably a good idea *if it's quick*.
+    * Do everything using Debian packages? I'd like to continue to avoid npm if at all possible.
 * Help me extract all regions (assuming I only start with major metros or something)? I can do the converting. I just need the regions, which are not mere squares. And I want to make sure I don't miss anything on the borders, across the borders, etc. Neither search index nor display.
 * Import kml from Organic Maps to Desert Atlas
 * Use the same sync protocol that Gnome Maps <-> NextCloud Maps uses
