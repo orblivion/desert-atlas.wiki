@@ -29,9 +29,12 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
         * In particular, water is kind of messed up right now. See the area around the statue of liberty.
     * Show housenumbers, though I think Protomaps on Leaflet doesn't do this normally. Would need to edit protomaps.js (or the equivalent for MapLibre GL or OpenLayers).
 
-* Basic improvements to search
-    * I want to [start adding more OSM metadata](https://github.com/orblivion/desert-atlas/issues/24) to the search index which would give the user options and maybe can be used in plain search otherwise.
+* Basic improvements to search (sqlite+fts5)
+    * I want to start adding more OSM metadata to the search index, which would give the user options and maybe can be used in plain search otherwise. I describe it in [this issue](https://github.com/orblivion/desert-atlas/issues/24) for the sake of displaying to the user but it would also make it available for search.
     * [Search non-latin characters](https://github.com/orblivion/desert-atlas/issues/39)
+    * [Short queries](https://github.com/orblivion/desert-atlas/issues/10)
+    * [Make "&" equivalent to "and"](https://github.com/orblivion/desert-atlas/issues/6)
+    * [Searching for nearby items across the 180/-180 longitude line](https://github.com/orblivion/desert-atlas/issues/32)
 
 * Basic frontend code cleanup
     * Clean up the code, maybe multiple files, etc
@@ -48,7 +51,7 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 
 ### Some less easy stuff:
 
-* Split `planet.osm.pbf` into "administrative regions" (countries, states, parts thereof for big ones, etc, like Organic Maps does) instead of rectangles.
+* Split `planet.osm.pbf` into "administrative regions" (countries, states, parts thereof for big ones, etc, like Organic Maps does) instead of rectangles. See the [post-launch](https://github.com/orblivion/desert-atlas/issues/4) section here.
     * [Geofabrik's extract process](https://download.geofabrik.de/technical.html). They don't publicize their actual scripts.
         * Their download policy is per-file, which wouldn't allow me to just download all of the regions already split. That said, it does allow for downloading each continent, in case that helps somehow.
     * I've also heard of use of [BBBike](https://extract.bbbike.org/)'s extracts. I don't know what all they could offer.
