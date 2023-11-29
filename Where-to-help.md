@@ -1,4 +1,6 @@
-TODO - just some scattered notes for now. gotta clean up.
+TODO - keep cleaning up
+
+TODO - link to existing github issues where I have them
 
 Check out the [announcement blog post](https://sandstorm.org/news/2023-11-14-osm-on-sandstorm) for a quick overview of how I put together the first version of Desert Atlas.
 
