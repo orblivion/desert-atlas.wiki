@@ -74,6 +74,6 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
     * Related to [this one](https://github.com/orblivion/desert-atlas/issues/24) but I assume there's a lot more to address search than simply matching street name and number in a fuzzy search. That said if we can get 80% of the way there with that I'm for it.
 * Navigation? Very low priority. You can export to Organic Maps for that.
 * Parallelize the build process by region.
-    * Right now it takes ~2.5 days to build the planet. Splitting the world into rectangles is maybe 10% of this time. Everything after this can be done in different Nanodes, Lambdas, Kuberneteses or whatever.
+    * Right now it takes ~2.5 days to build the planet. Splitting the world into rectangles is maybe 10% of this time. Each rectangle could be independently prepared in different Nanodes, Lambdas, Kuberneteses or whatever.
 * Copy the [NextCloud API](https://github.com/orgs/organicmaps/discussions/776) as a more convenient option than importing/exporting KML files. Hopefully get support for a few clients like Organic Maps and Gnome Maps.
 * Port front end to Go/WASM. Sounded like an interesting way to avoid the javascript ecosystem.
