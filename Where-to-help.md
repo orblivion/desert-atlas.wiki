@@ -47,7 +47,7 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
     * [Make "&" equivalent to "and"](https://github.com/orblivion/desert-atlas/issues/6)
     * [Searching for nearby items across the 180/-180 longitude line](https://github.com/orblivion/desert-atlas/issues/32)
 
-* Basic frontend code cleanup
+* Basic frontend code cleanup (JS/Typescript familiarity)
     * Clean up the code, maybe multiple files, etc
     * TypeScript - I may want to try Go/WASM, but in the short run Typscript is probably a good idea *if it's quick*.
     * Do everything using Debian packages? I'd like to continue to avoid npm if at all possible.
