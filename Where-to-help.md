@@ -59,6 +59,10 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
     * let me know any way I'm doing something stupid, inefficient, etc.
     * let me know if there's a cool feature or enhancement that I'm not using!
 
+* Browser/App integration
+    * Detecting support for [map://](https://github.com/orblivion/desert-atlas/issues/15) and [geo://](https://github.com/orblivion/desert-atlas/issues/14) links so users know before they try.
+    * ["Open in external app" failed in Fennec browser](https://github.com/orblivion/desert-atlas/issues/48) (if it fails here it might fail in Firefox overall)
+
 ### Some less easy stuff:
 
 * Split `planet.osm.pbf` into "administrative regions" (countries, states, parts thereof for big ones, etc, like Organic Maps does) instead of rectangles. See the [post-launch](https://github.com/orblivion/desert-atlas/issues/4) section here.
