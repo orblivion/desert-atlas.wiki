@@ -6,7 +6,8 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 
 # Low Hanging Fruit
 
-## [Space efficiency](https://github.com/orblivion/desert-atlas/issues/58) (sqlite3 familiarity)
+## Space efficiency (sqlite3 familiarity)
+* [See this issue](https://github.com/orblivion/desert-atlas/issues/58)
 * sqlite3 [vacuum](https://sqlite.org/lang_vacuum.html). Run this after every import or delete?
 * sqlite3 - anything that could shrink the database?
     * It's mostly text. The csv files I import compress so well and expand into a comparatively huge database file. I would even be open to having the db compressed on disk but decompressed into /tmp just to run, though that runs the risk of being slow to start.
