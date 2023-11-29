@@ -30,7 +30,7 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
     * Show housenumbers, though I think Protomaps on Leaflet doesn't do this normally. Would need to edit protomaps.js (or the equivalent for MapLibre GL or OpenLayers).
 * Basic improvements to search
     * I want to start adding more OSM metadata to the search index which would give the user options and maybe can be used in plain search otherwise.
-* Basic frontend cleanup
+* Basic frontend code cleanup
     * Clean up the code, maybe multiple files, etc
     * TypeScript - I may want to try Go/WASM, but in the short run Typscript is probably a good idea *if it's quick*.
     * Do everything using Debian packages? I'd like to continue to avoid npm if at all possible.
