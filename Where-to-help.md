@@ -33,7 +33,7 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 
 * Data in search index
     * I want to start adding more OSM metadata to the search index, which would give the user options and maybe can be used in plain search otherwise. I describe it in [this issue](https://github.com/orblivion/desert-atlas/issues/24) for the sake of displaying to the user but it would also make it available for search.
-    * [Less car-centric items to show up in search])https://github.com/orblivion/desert-atlas/issues/56)
+    * [Less car-centric items to show up in search](https://github.com/orblivion/desert-atlas/issues/56)
 
 * Basic improvements to search (sqlite+fts5)
     * [Search non-latin characters](https://github.com/orblivion/desert-atlas/issues/39)
