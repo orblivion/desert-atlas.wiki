@@ -27,7 +27,7 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 ## Data in tiles (OSM familiarity):
 * [Improve the data contained in the pmtiles files](https://github.com/orblivion/desert-atlas/issues/19 (see post-launch)), and how it's displayed (keeping in mind that changing to MapLibre GL or OpenLayers might affect the latter)
 * Fix up land area types and water (earth, ferry, water names (without the extra lakes everywhere!), etc. Compare with [openmaptiles-based lua script](https://github.com/systemed/tilemaker/blob/master/resources/process-openmaptiles.lua).
-    * In particular, water is kind of messed up right now. See the area around the statue of liberty.
+    * In particular, water is kind of messed up right now. See NYC for the worst example I've found. [See here](https://github.com/orblivion/desert-atlas/issues/19) for details.
 * Show housenumbers, though I think Protomaps on Leaflet doesn't do this normally. Would need to edit protomaps.js (or the equivalent for MapLibre GL or OpenLayers).
 * [Less car-centric items on the map](https://github.com/orblivion/desert-atlas/issues/56)
 * [Replace the geojson empty world map with a nicer pmtiles based one](https://github.com/orblivion/desert-atlas/issues/3) that's super low res so it doesn't take up more disk space.
