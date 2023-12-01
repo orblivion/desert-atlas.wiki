@@ -1,4 +1,4 @@
-Check out the [announcement blog post](https://sandstorm.org/news/2023-11-14-osm-on-sandstorm) for a quick overview of how I put together the first version of Desert Atlas.
+Check out the [announcement blog post](https://sandstorm.org/news/2023-12-05-osm-on-sandstorm) for a quick overview of how I put together the first version of Desert Atlas.
 
 If something below sounds like something you can easily help out with, or even offer a bit of advice on, it would be appreciated. The first version of Desert Atlas was created with a surface level understanding of a lot of different things. If you have ideas not listed here, I'm all ears, and of course you could just take a look at [open issues](https://github.com/orblivion/desert-atlas/issues).
 
