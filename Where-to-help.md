@@ -7,6 +7,7 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 # Low Hanging Fruit
 
 ## Space efficiency (sqlite3 familiarity)
+* Note: At some point we will want to [Switch to Nominatim lite](https://github.com/orblivion/desert-atlas/issues/65) which means sqlite-specific stuff will be out of our hands. So the following may not be a very high priority. Then again I don't know when it'll be out so it's worth considering.
 * [See this issue](https://github.com/orblivion/desert-atlas/issues/58)
 * sqlite3 [vacuum](https://sqlite.org/lang_vacuum.html). Run this after every import or delete?
 * sqlite3 - anything that could shrink the database?
@@ -33,11 +34,13 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 * [Replace the geojson empty world map with a nicer pmtiles based one](https://github.com/orblivion/desert-atlas/issues/3) that's super low res so it doesn't take up more disk space.
 
 ## Data in search index (OSM familiarity)
+* [Switch to Nominatim lite](https://github.com/orblivion/desert-atlas/issues/65) (I learned about this one late, it may well obviate the below items)
 * I want to start adding more OSM metadata to the search index, which would give the user options and maybe can be used in plain search otherwise. I describe it in [this issue](https://github.com/orblivion/desert-atlas/issues/24) for the sake of displaying to the user but it would also make it available for search.
 * [Less car-centric items to show up in search](https://github.com/orblivion/desert-atlas/issues/56)
 * [Look at relations when extracting serach data](https://github.com/orblivion/desert-atlas/issues/43)
 
 ## Basic improvements to search (sqlite+fts5 familiarity)
+* [Switch to Nominatim lite](https://github.com/orblivion/desert-atlas/issues/65) (I learned about this one late, it may well obviate the below items)
 * [Search non-latin characters](https://github.com/orblivion/desert-atlas/issues/39)
 * [Short queries](https://github.com/orblivion/desert-atlas/issues/10)
 * [Make "&" equivalent to "and"](https://github.com/orblivion/desert-atlas/issues/6)
