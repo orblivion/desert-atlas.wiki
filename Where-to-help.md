@@ -68,10 +68,11 @@ I would just ask that you reach out (creating a [new issue](https://github.com/o
 
 # Some less easy stuff:
 
-* Split `planet.osm.pbf` into "administrative regions" (countries, states, parts thereof for big ones, etc, like Organic Maps does) instead of rectangles. See the [post-launch](https://github.com/orblivion/desert-atlas/issues/4) section here.
+* Split `planet.osm.pbf` into "administrative regions" (countries, states, parts thereof for big ones, etc, like Organic Maps does) instead of rectangles. [See here](https://github.com/orblivion/desert-atlas/issues/66).
     * [Geofabrik's extract process](https://download.geofabrik.de/technical.html). They don't publicize their actual scripts.
         * The limiting factor of their download policy is per-_file_, which prohibits simply downloading (for instance) every country individually in one day. That said, it does allow for downloading every _continent_, in case that helps somehow.
     * I've also heard of use of [BBBike](https://extract.bbbike.org/)'s extracts. I don't know what all they could offer.
+    * I've heard osmium-tool is the way to go. If you know this tool, please chime in!
 
 * Searching addresses
     * Related to [this one](https://github.com/orblivion/desert-atlas/issues/24) but I assume there's a lot more to address search than simply matching street name and number in a fuzzy search. That said if we can get 80% of the way there with that I'm for it.
